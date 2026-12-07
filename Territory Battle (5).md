@@ -1,0 +1,36 @@
+✥
+
+✥
+
+ROTATE YOUR PHONE\
+TO LANDSCAPE
+
+# TERRITORY **BATTLE**
+
+# TERRITORY **BATTLE**
+
+## CHOOSE YOUR CHARACTER
+
+LATTE
+
+Determined
+
+ROAST
+
+Competitive
+
+## SELECT LEVEL
+
+## OPTIONS
+
+VOLUME [x] SCREEN SHAKE
+
+1P: ARROWS (or WASD) 2P: P1 = ARROWS, P2 = WASD P / ESC = PAUSE
+
+## PAUSED
+
+♛
+
+# SEE YOU **SOON!**
+
+The game is inactive. Close this tab to exit.
